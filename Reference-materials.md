@@ -7,4 +7,6 @@
 ## Software packages
 
 - Python Mesa library
+- NetLogo
+
 
