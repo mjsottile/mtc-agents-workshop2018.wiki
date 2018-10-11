@@ -39,3 +39,4 @@ Participants in this workshop will learn about agent-based modeling in the conte
 * Traffic
 * Opinion dynamics
 * Particle systems
+* Daisyworld
