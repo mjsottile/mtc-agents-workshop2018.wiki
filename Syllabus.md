@@ -1,7 +1,7 @@
 ## Logistics
 
 * Dates: October 13 and 20, 2018
-* Times: 10AM - 5PM
+* Times: 10AM - 5PM (Lunch 12-1pm, break 3-3:30pm)
 
 ## Goals
 
@@ -40,3 +40,4 @@ Participants in this workshop will learn about agent-based modeling in the conte
 * Opinion dynamics
 * Particle systems
 * Daisyworld
+* Diffusion limited aggregation
