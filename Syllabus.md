@@ -3,6 +3,15 @@
 * Dates: October 13 and 20, 2018
 * Times: 10AM - 5PM
 
+## Goals
+
+Participants in this workshop will learn about agent-based modeling in the context of the processing programming language.  Specific topics will include:
+
+* Modeling agent behaviors to capture microdynamics in complex systems.
+* Understanding how to represent different spaces in which agents reside.  These will include continuous, discretized, and graph-based spaces.
+* Looking at different scheduling methods for performing agent actions and interactions.
+* The use of object modeling to capture orthogonal aspects of an ABM.
+
 ## Schedule
 
 ### October 13
