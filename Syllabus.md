@@ -30,3 +30,11 @@ Participants in this workshop will learn about agent-based modeling in the conte
 * Scheduling, time, causality
 * Hands On 5 : Ecological model
 
+## Models
+
+* Cellular automata on 2D grids
+* Flocking: Reynold's "boids"
+* Predator/prey model
+* Traffic
+* Opinion dynamics
+* Particle systems
