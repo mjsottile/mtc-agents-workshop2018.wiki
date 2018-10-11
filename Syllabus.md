@@ -11,6 +11,7 @@ Participants in this workshop will learn about agent-based modeling in the conte
 * Understanding how to represent different spaces in which agents reside.  These will include continuous, discretized, and graph-based spaces.
 * Looking at different scheduling methods for performing agent actions and interactions.
 * The use of object modeling to capture orthogonal aspects of an ABM.
+* Computational complexity and data structure considerations.
 
 ## Schedule
 
