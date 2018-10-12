@@ -11,6 +11,5 @@
 
 ## Software packages
 
-- Python Mesa library
+- Python Mesa library : https://mesa.readthedocs.io/en/master/
 - NetLogo
-
