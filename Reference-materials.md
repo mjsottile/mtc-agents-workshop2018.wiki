@@ -17,4 +17,4 @@
 ## Software packages
 
 - Python Mesa library : https://mesa.readthedocs.io/en/master/
-- NetLogo
+- NetLogo : http://ccl.northwestern.edu/netlogo/
