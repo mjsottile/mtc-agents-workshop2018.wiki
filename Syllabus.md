@@ -23,6 +23,8 @@ Participants in this workshop will learn about agent-based modeling in the conte
 * Hands On 1 : Freely moving agent in a torus
 * World, spaces, topologies
 * Hands On 2 : Conway's game of life
+* Agents/agent vs agent/world interactions
+* Hands On 3 : Slime molds
 * Agents: state and state transition
 * Hands On 3 : Boids
 
