@@ -43,3 +43,5 @@ Participants in this workshop will learn about agent-based modeling in the conte
 * Particle systems
 * Daisyworld
 * Diffusion limited aggregation
+* Ants and pheromone trails
+* Slime molds
