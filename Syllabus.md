@@ -26,11 +26,11 @@ Participants in this workshop will learn about agent-based modeling in the conte
 * Agents: state and state transition
 * Hands On 3 : Boids
 
-### October 20
+### October 20 (tentative)
 
-* Frameworks for ABM
-* Hands On 4 : Naming game on grids
 * Scheduling, time, causality
+* Hands On 4 : Naming game on grids
+* Frameworks for ABM
 * Hands On 5 : Ecological model
 
 ## Models
