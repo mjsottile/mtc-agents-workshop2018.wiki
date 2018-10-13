@@ -19,10 +19,3 @@ Open processing, and paste the following code into the sketch that opens.
       fill(color(220,60,130));
       ellipse(150,150,200,200);
     }
-
-## 3. Download course materials
-
-Download the zip file from here:
-
-LINK
-
