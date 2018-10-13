@@ -18,3 +18,7 @@
 
 - Python Mesa library : https://mesa.readthedocs.io/en/master/
 - NetLogo : http://ccl.northwestern.edu/netlogo/
+
+## Interesting stuff
+
+- https://www.nature.com/articles/srep37969
