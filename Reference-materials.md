@@ -12,6 +12,8 @@
     - https://natureofcode.com
 - Leandro Nunes de Castro, _Fundamentals of Natural Computing: Basic Concepts, Algorithms, and Applications_ (2006)
     - https://www.crcpress.com/Fundamentals-of-Natural-Computing-Basic-Concepts-Algorithms-and-Applications/de-Castro/p/book/9781584886433
+- Adamatzky, Andrew, Martínez, Genaro J. (Eds.), _Designing Beauty: The Art of Cellular Automata_ (2016)
+    - https://www.springer.com/us/book/9783319272696
 
 
 ## Software packages
