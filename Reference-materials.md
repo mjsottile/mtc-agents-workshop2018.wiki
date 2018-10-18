@@ -24,3 +24,7 @@
 ## Interesting stuff
 
 - "Primordial Particle Systems" paper : https://www.nature.com/articles/srep37969
+- Naming game model: http://syntacticsalt.com/blog/2011-04-16-naming-game.html
+- Diffusion-limited aggregation: http://syntacticsalt.com/blog/2010-08-22-3d-dla-haskell.html
+- Forest fire model: http://syntacticsalt.com/blog/2010-08-30-forest-fire.html
+- Flocking: http://syntacticsalt.com/blog/2011-03-10-functional-flocks.html
