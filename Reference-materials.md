@@ -23,6 +23,7 @@
 
 ## Interesting stuff
 
+- Simulating the world (in Emoji) : http://ncase.me/simulating/
 - Eden: https://vimeo.com/11032248
 - "Primordial Particle Systems" paper : https://www.nature.com/articles/srep37969
 - Naming game model: http://syntacticsalt.com/blog/2011-04-16-naming-game.html
